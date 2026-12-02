@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="58dp"
+    android:elevation="10dp"
+    android:background="@color/white"
+    android:orientation="horizontal">
+
+    <LinearLayout
+        android:id="@+id/navHome"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:src="@drawable/ic_nav_home"
+            android:contentDescription="Início" />
+
+        <View
+            android:id="@+id/navHomeLine"
+            android:layout_width="22dp"
+            android:layout_height="2dp"
+            android:layout_marginTop="3dp"
+            android:background="@color/olfy_navy"
+            android:visibility="invisible" />
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/navCategorias"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:src="@drawable/ic_nav_grid"
+            android:contentDescription="Categorias" />
+
+        <View
+            android:id="@+id/navCategoriasLine"
+            android:layout_width="22dp"
+            android:layout_height="2dp"
+            android:layout_marginTop="3dp"
+            android:background="@color/olfy_navy"
+            android:visibility="invisible" />
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/navCarrinho"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:src="@drawable/ic_nav_cart"
+            android:contentDescription="Carrinho" />
+
+        <View
+            android:id="@+id/navCarrinhoLine"
+            android:layout_width="22dp"
+            android:layout_height="2dp"
+            android:layout_marginTop="3dp"
+            android:background="@color/olfy_navy"
+            android:visibility="invisible" />
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/navConfig"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:src="@drawable/ic_nav_settings"
+            android:contentDescription="Configurações" />
+
+        <View
+            android:id="@+id/navConfigLine"
+            android:layout_width="22dp"
+            android:layout_height="2dp"
+            android:layout_marginTop="3dp"
+            android:background="@color/olfy_navy"
+            android:visibility="invisible" />
+    </LinearLayout>
+</LinearLayout>

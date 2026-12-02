@@ -2,4 +2,20 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="olfy_navy">#FF141B52</color>
+    <color name="olfy_navy_dark">#FF0A0F33</color>
+    <color name="olfy_gold">#FFE0AE66</color>
+    <color name="olfy_gold_dark">#FFB98A3E</color>
+    <color name="olfy_gold_soft">#FFFBF1DE</color>
+    <color name="olfy_text">#FF1A1A2E</color>
+    <color name="olfy_muted">#FF8A8A99</color>
+    <color name="olfy_stroke">#FF3A3A3A</color>
+    <color name="olfy_track">#FF2B2B2B</color>
+    <color name="olfy_bg">#FFFAF7F2</color>
+    <color name="olfy_line">#FFECE5D8</color>
+    <color name="olfy_green_bg">#FFD9F5DD</color>
+    <color name="olfy_green_text">#FF1E7A2B</color>
+    <color name="olfy_red">#FFD93636</color>
+    <color name="olfy_burgundy">#FF8A3539</color>
+    <color name="olfy_card_bg">#FFFAFAFA</color>
 </resources>

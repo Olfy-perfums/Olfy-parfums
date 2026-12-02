@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="40dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <TextView
+        android:id="@+id/tabDashboard"
+        android:layout_width="0dp"
+        android:layout_height="36dp"
+        android:layout_marginEnd="3dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_tab"
+        android:gravity="center"
+        android:text="Dashboard"
+        android:textColor="@color/olfy_navy"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tabPerfumes"
+        android:layout_width="0dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="3dp"
+        android:layout_marginEnd="3dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_tab"
+        android:gravity="center"
+        android:text="Perfumes"
+        android:textColor="@color/olfy_navy"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tabCategorias"
+        android:layout_width="0dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="3dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_tab"
+        android:gravity="center"
+        android:text="Categorias"
+        android:textColor="@color/olfy_navy"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tabAssinaturas"
+        android:layout_width="0dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="3dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_tab"
+        android:gravity="center"
+        android:text="Assinaturas"
+        android:textColor="@color/olfy_navy"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+</LinearLayout>
